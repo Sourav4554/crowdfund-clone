@@ -1,5 +1,6 @@
 :root{
 --primary-color:#3BBDC4;
+--primary-color2:#fff;
 --neutral-black:#000;
 --neutral-gray:#7a7a7a;
 }
@@ -10,4 +11,28 @@ box-sizing: border-box;
 list-style: none;
 text-decoration: none;
 font-family: "Outfit", sans-serif;
+ }
+
+/*for-navbar */
+nav{
+width: 100%;
+padding: 18px 10px;
+background-color: #000;
+}
+.navbar{
+width: 85%;
+background-color: #7a7a7a;
+margin: 1% auto;
+padding: 10px 8px;
+display: flex;
+justify-content: space-between;
+}
+.for-navlinks ul>li{
+display: inline;
+margin: 0 10px;
+font-size: 1rem;
+}
+.for-navlinks>ul>li>a{
+color:var(--primary-color2) ;
+padding: 5px 8px;
 }
