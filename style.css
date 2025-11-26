@@ -3,6 +3,7 @@
   --primary-color2: #fff;
   --neutral-black: #000;
   --neutral-gray: #7a7a7a;
+  --button-hover:#147C72
 }
 * {
   margin: 0;
@@ -11,6 +12,7 @@
   list-style: none;
   text-decoration: none;
   font-family: "Outfit", sans-serif;
+  transition: all 0.3s ease;
 }
 body{
     background-color:#fafafa;
@@ -38,7 +40,9 @@ nav {
   color: var(--primary-color2);
   padding: 5px 8px;
 }
-
+.for-navlinks > ul > li:hover a{
+border-bottom:1px solid gray ;
+}
 .main-hero-container {
   position: absolute;
   top: 0;
@@ -113,6 +117,14 @@ nav {
   font-weight: bold;
   padding: 1em 2em;
   border-radius: 25px;
+}
+.for-buttons > button:hover,
+.button-section > button:hover {
+cursor: pointer;
+background-color: var(--button-hover);
+}
+.icon-button>button:hover{
+cursor: pointer;
 }
 .icon-button {
   display: flex;
@@ -233,4 +245,8 @@ opacity: 0.5;
 }
 .last-content button{
 background-color: rgba(128, 128, 128, 0.596);
+}
+.last-content button:hover{
+cursor:alias;
+background-color: rgba(128, 128, 128, 0.596); ;
 }
