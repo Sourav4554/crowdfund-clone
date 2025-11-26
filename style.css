@@ -56,8 +56,13 @@ margin-top: 13%;
 width: 55%;
 background-color: #e07979;
 padding: 5px 10px;
+gap: 20px;
+display: flex;
+flex-direction: column;
+height: 200vh;
+
 }
-.section-1{
+.section-1,.section-2{
 border: 1px solid red;
 background-color: var(--primary-color2);
 display: flex;
@@ -66,10 +71,13 @@ gap: 25px;
 border-radius: 5px;
 padding: 20px 18px;
 }
+.section-2{
+padding-bottom: 40px;
+}
 .for-one-logo img{
 display: block;
 margin: 0 auto;
-margin-top: -5%;
+margin-top: -7%;
 }
 .for-details{
 padding: 10px 8px;
@@ -116,4 +124,41 @@ position: absolute;
 width: 50px;
 object-fit: cover;
 left: -13%;
+}
+.for-numbers{
+display: flex;
+justify-content: space-between;
+padding: 15px;
+max-width: 80%;
+}
+.for-numbers>.num-1,.num-2,.num-3{
+border-right: 1px solid rgba(128, 128, 128, 0.568);
+text-align: start;
+text-align: center;
+flex-grow: 1;
+}
+.num-3{
+border-right: none;
+}
+.num-1>h2,.num-1>p{
+text-align: start;
+}
+.for-numbers h2{
+font-size: 2rem;
+}
+.for-numbers p{
+font-size: 0.9rem;
+color: var(--neutral-gray);
+}
+.progress-bar{
+width: 95%;
+background-color: rgba(128, 128, 128, 0.568);
+border-radius: 25px;
+margin-left: 2%;
+}
+.progress-bar>.bar{
+width: 75%;
+height: 2vh;
+background-color: var(--primary-color);
+border-radius: 25px;
 }
